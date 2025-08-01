@@ -1,0 +1,1 @@
+ho cambiato le reference a evento tra gli argomenti delle funzioni a pointer a eventi per evitare shallow copy ma il programma era gia scritto cosi, confrontarsi con gli altri
